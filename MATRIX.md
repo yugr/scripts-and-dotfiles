@@ -142,10 +142,27 @@ TODO
 
 # Android clients
 
-Most modern chats support only Element Call calls
+Most modern Matrix chats support only Element Call calls
 which are not (yet) covered here.
 
-FluffyChat does not seem to support calls
+Shildi Legacy (not Next !) and Element Classic seem to call fine.
+
+For Shildi Legacy do
+  - run
+  - select "Начнём"
+  - select "Пользовательский сервер"
+  - enter server address
+  - select "Войти" and enter credentials
+
+FluffyChat client does not seem to support calls
 ([#1313](https://github.com/krille-chan/fluffychat/issues/1313)).
 
-Shildi Legacy (not Next) and Element Classic seem to call fine.
+# Iphone clients
+
+Element Classic seems to work fine:
+  - run and wait for server selection screen
+    * in censored regions first time you'll have to wait ~2 mins
+      (while it tries to reach matrix.org)
+  - select "Изменить" on server selection screen
+  - enter server address
+  - enter credentials
