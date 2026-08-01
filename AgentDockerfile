@@ -34,7 +34,7 @@ LABEL description="Agent-friendly environment based on Ubuntu"
 
 ARG DEBIAN_FRONTEND=noninteractive
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+RUN apt-get update && apt-get upgrade && apt-get install -y --no-install-recommends \
     # Common tools
     bc \
     curl \
